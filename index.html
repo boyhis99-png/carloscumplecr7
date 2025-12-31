@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feliz Cumple Carlitos - 16 Años</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="confetti-container"></div>
+
+    <!-- Pantalla de entrada -->
+    <div id="intro-screen">
+      <div class="intro-content">
+        <img src="cruzazul-logo.jpg" alt="Cruz Azul" class="intro-logo pulse">
+        <h1 class="intro-title">PREPARATE CARLITOS...</h1>
+        <p class="intro-subtitle">Haz clic para comenzar la fiesta</p>
+        <button class="start-button"
+  onclick="
+    document.getElementById('intro-screen').classList.add('hidden');
+    document.getElementById('main-content').classList.remove('hidden');
+  ">
+  ENTRAR
+</button>
+      </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <main id="main-content" class="hidden">
+      <!-- Header con título animado -->
+      <header class="hero-section">
+        <div class="hero-background"></div>
+        <div class="floating-balls"></div>
+        <h1 class="main-title">
+          <span class="title-line">FELIZ CUMPLEAÑOS</span>
+          <span class="title-name">CARLITOS</span>
+          <span class="title-age">16 AÑOS</span>
+          <img src="ronaldo-cruzazul.png" alt="Cruz Azul" class="intro-logo pulse">
+        </h1>
+        <div class="cr7-badge bounce">
+          <span class="cr7-number">7</span>
+          <span class="cr7-text">CR7</span>
+          <span class="cr7-team">CRUZ AZUL</span>
+          <img src="ronaldo-cruzazul.png" alt="Cruz Azul" class="intro-logo pulse">
+        </div>
+      </header>
+
+      <!-- Sección del pastel -->
+      <section class="cake-section">
+        <h2 class="section-title">Sopla las velas</h2>
+        <p class="cake-instruction">Haz clic en el pastel para apagar las velas</p>
+        <div class="cake-container">
+          <div class="cake" id="cake">
+            <!-- Velas -->
+            <div class="candles">
+              <div class="candle candle-1"><div class="flame"></div></div>
+              <div class="candle candle-2"><div class="flame"></div></div>
+              <div class="candle candle-3"><div class="flame"></div></div>
+              <div class="candle candle-4"><div class="flame"></div></div>
+              <div class="candle candle-5"><div class="flame"></div></div>
+              <div class="candle candle-6"><div class="flame"></div></div>
+              <div class="candle candle-7"><div class="flame"></div></div>
+              <div class="candle candle-8"><div class="flame"></div></div>
+              <div class="candle candle-9"><div class="flame"></div></div>
+              <div class="candle candle-10"><div class="flame"></div></div>
+              <div class="candle candle-11"><div class="flame"></div></div>
+              <div class="candle candle-12"><div class="flame"></div></div>
+              <div class="candle candle-13"><div class="flame"></div></div>
+              <div class="candle candle-14"><div class="flame"></div></div>
+              <div class="candle candle-15"><div class="flame"></div></div>
+              <div class="candle candle-16"><div class="flame"></div></div>
+            </div>
+            <!-- Pastel -->
+            <div class="cake-top">
+              <span class="cake-text">16</span>
+            </div>
+            <div class="cake-middle"></div>
+            <div class="cake-bottom"></div>
+            <div class="cake-plate"></div>
+          </div>
+        </div>
+        <p id="cake-message" class="cake-message hidden">PIDE UN DESEO... QUE CRUZ AZUL SEA CAMPEON!</p>
+      </section>
+
+      <!-- Sección de mensaje especial -->
+      <section class="message-section">
+        <div class="message-card">
+          <img src="carlos1.png" alt="Cruz Azul" class="intro-logo pulse">
+          <img src="cruzazul-logo.jpg" alt="Cruz Azul" class="message-logo">
+          <h2>Un mensaje especial para ti</h2>
+          <p class="message-text">
+            Querido Carlitos, hoy cumples 16 años y eso hay que celebrarlo a lo grande...
+            <br><br>
+            Eres un verdadero aficionado del Cruz Azul (aunque sufras mucho jaja),
+            pero eso demuestra tu lealtad. Que este nuevo año de vida te traiga muchas
+            alegrias, goles y... ¡tal vez hasta un campeonato!
+            <br><br>
+            <strong>ARRIBA LA MAQUINA!</strong>
+          </p>
+        </div>
+      </section>
+
+      <!-- Galería de fotos de Carlitos -->
+      <section class="gallery-section">
+        <h2 class="section-title">Los mejores momentos de Carlitos</h2>
+        <img src="carlos2.png" alt="Cruz Azul" class="intro-logo pulse">
+        <img src="carlos3.png" alt="Cruz Azul" class="intro-logo pulse">
+        <img src="carlos4.png" alt="Cruz Azul" class="intro-logo pulse">
+        <img src="carlos5.png" alt="Cruz Azul" class="intro-logo pulse">
+        <img src="carlos6.png" alt="Cruz Azul" class="intro-logo pulse">
+        <div class="gallery-grid" id="gallery-grid">
+          <!-- Las fotos se cargarán dinámicamente -->
+        </div>
+      </section>
+
+      <!-- Sección de memes de Cruz Azul -->
+      <section class="memes-section">
+        <h2 class="section-title">Galeria de la Aficion</h2>
+        <div class="memes-grid" id="memes-grid">
+          <!-- Los memes se cargarán dinámicamente -->
+        </div>
+      </section>
+
+      <!-- Mensaje final con animación -->
+      <section class="final-section">
+        <div class="final-message">
+          <h2>QUE LA PASES INCREIBLE</h2>
+          <p>De parte de tu familia que te quiere mucho</p>
+          <div class="hearts-container">
+            <span class="heart">💙</span>
+            <span class="heart">🤍</span>
+            <span class="heart">💙</span>
+          </div>
+          <div class="siuuu-container">
+            <button id="siuuu-btn" class="siuuu-btn">SIUUUUU!</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>ARRIBA LA MAQUINA! - Cruz Azul 2024</p>
+        <p class="small">Hecho con 💙 para Carlitos</p>
+      </footer>
+    </main>
+
+    <script type="module" src="main.ts"></script>
+  </body>
+</html>
